@@ -10,6 +10,7 @@ Static, responsive company website for [b3nindustries.com](https://b3nindustries
 - `focus.html` / `focus.css` / `focus.js` — dedicated FOCUS Wallet page with the technical-drawing presentation and draggable product render
 - `bench.html` — standalone BENCH measurement comparison page, supplied by Kyle; its styling, reference data and behavior are self-contained
 - `spaces.html` — SPACES 360° virtual tour service with an embedded Kim Apt 1 example
+- `apps.html` — central directory for the 18 imported B3N and experimental applications
 - `projects.html` — selected work and research programs
 - `about.html` — company profile, search-focused service context and a collapsible Kyle Bennett founder card linked to `kylebrbennett.com`
 - `contact.html` — project inquiry information and direct email
@@ -20,7 +21,7 @@ BENCH includes a direct link back to the main site. The public SPACES page remai
 
 ## Search foundations
 
-Every public page has a unique title, description, canonical URL and social-sharing metadata. The homepage establishes the B3N Industries organization and founder relationship in JSON-LD; relevant interior pages describe their page, person, service, product or app entity. `sitemap.xml` lists the nine public URLs and `robots.txt` advertises the sitemap.
+Every public page has a unique title, description, canonical URL and social-sharing metadata. The homepage establishes the B3N Industries organization and founder relationship in JSON-LD; relevant interior pages describe their page, person, service, product or app entity. `sitemap.xml` lists the ten public URLs and `robots.txt` advertises the sitemap.
 
 Canonical and sitemap URLs match the static `.html` filenames, so the search signals point to the same paths that a manual or GitHub Pages upload reliably serves.
 
