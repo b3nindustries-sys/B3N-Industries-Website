@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Compare the estimated landed cost of importing an item into Trinidad and Tobago with its local retail price.">
+<meta name="theme-color" content="#090b0d">
+<title>Trinidad Store Finder | B3N Industries</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="#top"><span class="mark">B3N</span><span>INDUSTRIES <small>PROCUREMENT TOOLS</small></span></a><span class="status">INDEPENDENT APPLICATION / BETA</span></header>
+<main id="top">
+<section class="hero"><p class="eyebrow">B3N / Trinidad & Tobago</p><h1>Buy local.<br><em>Or bring it in?</em></h1><p>Compare a local shelf price against an estimated US-to-Trinidad landed cost. Adjust the assumptions to match your courier quote and the item's customs classification.</p></section>
+<section class="workspace">
+<div class="panel">
+<div class="section-title"><span>01 / ITEM DETAILS</span><h2>What are you buying?</h2></div>
+<label>Product name <input id="product" type="text" placeholder="e.g. Bambu Lab P1S"></label>
+<div class="two"><label>US item price (USD)<input id="price" type="number" min="0" step=".01" value="599"></label><label>Local price (TTD)<input id="local" type="number" min="0" step=".01" value="4000"></label></div>
+<div class="two"><label>Boxed weight (lb)<input id="weight" type="number" min="0" step=".1" value="35"></label><label>USD → TTD rate<input id="fx" type="number" min="0" step=".01" value="6.80"></label></div>
+<div class="section-title sub"><span>02 / IMPORT ASSUMPTIONS</span><h2>Set your landed costs.</h2></div>
+<label>Courier <select id="courier"><option value="custom">Custom / enter rate</option><option>Swiftbox</option><option>Ship Tropical</option><option>UEI</option></select></label>
+<div class="two"><label>Freight rate (TTD / lb)<input id="freight" type="number" min="0" step=".01" value="28"></label><label>US domestic shipping (USD)<input id="domestic" type="number" min="0" step=".01" value="0"></label></div>
+<div class="two"><label>Insurance (%)<input id="insurance" type="number" min="0" max="100" step=".1" value="2"></label><label>Estimated duty (%)<input id="duty" type="number" min="0" max="100" step=".1" value="10"></label></div>
+<div class="two"><label>Online purchase tax (%)<input id="onlineTax" type="number" min="0" max="100" step=".1" value="7"></label><label>VAT (%)<input id="vat" type="number" min="0" max="100" step=".1" value="12.5"></label></div>
+<label>Other courier / handling fees (TTD)<input id="fees" type="number" min="0" step=".01" value="0"></label>
+<p class="hint">Courier rates and duty depend on the shipment and tariff classification. Enter the quote you were given. The default values are illustrative assumptions, not verified current rates.</p>
+<button id="reset" class="quiet" type="button">Reset example values</button>
+</div>
+<aside class="results" aria-live="polite"><div class="section-title"><span>03 / COMPARISON</span><h2>Your estimate.</h2></div>
+<p class="winner" id="winner">Enter your details to compare.</p>
+<div class="price-card"><span>ESTIMATED LANDED COST</span><strong id="landed">TT$—</strong><small id="landedRange">Based on the assumptions entered</small></div>
+<div class="price-card local"><span>LOCAL RETAIL PRICE</span><strong id="localOut">TT$4,000.00</strong><small id="difference">Comparison pending</small></div>
+<h3>Import cost breakdown</h3><dl id="breakdown"></dl>
+<p class="disclaimer">Planning estimate only. Actual customs duty, VAT treatment, customs value, courier dimensional-weight rules, brokerage and other charges may differ. Confirm the tariff classification and final quote with the courier or relevant authority before purchasing.</p>
+</aside>
+</section>
+</main>
+<footer><span>© 2026 B3N Industries</span><a href="https://b3nindustries.com">B3N Industries ↗</a><span>Engineering for the future</span></footer>
+<script src="app.js"></script>
+</body></html>
